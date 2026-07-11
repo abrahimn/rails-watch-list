@@ -1,0 +1,14 @@
+class CreateMovies < ActiveRecord::Migration[8.1]
+  def change
+    create_table :movies do |t|
+      t.string :title
+      t.string :string
+      t.string :overview
+      t.string :text
+      t.string :poster_url
+      t.float :rating
+
+      t.timestamps
+    end
+  end
+end
