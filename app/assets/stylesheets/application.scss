@@ -10,3 +10,91 @@
 // Your CSS partials
 @import "components/index";
 @import "pages/index";
+
+
+body {
+  background-color: #f7f7f7;
+  color: #212529;
+}
+
+.hero-banner {
+  min-height: 420px;
+  background-image:
+    linear-gradient(
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.55)
+    ),
+    asset-url("cinema-banner.jpg");
+
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 40px;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero-content h1 {
+  font-size: 52px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.hero-content p {
+  font-size: 20px;
+  margin-bottom: 28px;
+}
+
+.list-card {
+  height: 220px;
+  border-radius: 12px;
+  background:
+    linear-gradient(
+      135deg,
+      rgba(25, 25, 25, 0.95),
+      rgba(75, 75, 75, 0.85)
+    );
+
+  color: white;
+  display: flex;
+  align-items: flex-end;
+  padding: 24px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.list-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+}
+
+.list-card h3 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.list-card p {
+  color: #dddddd;
+  margin-bottom: 0;
+}
+
+
+.movie-poster {
+  height: 420px;
+  object-fit: cover;
+}
+
+.bookmark-comment {
+  border-left: 4px solid #dc3545;
+  padding-left: 12px;
+  margin-top: 16px;
+  color: #555555;
+  font-style: italic;
+}
